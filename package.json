@@ -1,0 +1,22 @@
+{
+  "name": "talk-cli",
+  "version": "1.0.0",
+  "description": "Standalone WeChat ilink bot CLI — login, receive and send messages",
+  "type": "module",
+  "scripts": {
+    "login": "tsx src/index.ts login",
+    "chat":  "tsx src/index.ts chat",
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "qrcode-terminal": "0.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
