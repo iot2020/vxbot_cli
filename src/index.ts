@@ -1,8 +1,8 @@
 /**
- * talk-cli — interact with WeChat ilink Bot from the terminal.
+ * vxbot_cli — interact with WeChat ilink Bot from the terminal.
  *
  * Commands:
- *   npm run login   QR-code login, saves token to ~/.talk_cli/creds.json
+ *   npm run login   QR-code login, saves token to ~/.vxbot_cli/creds.json
  *   npm run chat    Interactive receive/send loop
  */
 import readline from "node:readline";

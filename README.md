@@ -1,4 +1,4 @@
-# talk-cli
+# vxbot_cli
 
 A standalone terminal client for interacting with a WeChat ilink Bot.  
 It supports QR-code login and an interactive receive/send chat loop — no plugin SDK required.
@@ -17,7 +17,7 @@ npm install
 
 ### 1. Login
 
-Authenticate by scanning a WeChat QR code. Credentials are saved to `~/.talk_cli/creds.json`.
+Authenticate by scanning a WeChat QR code. Credentials are saved to `~/.vxbot_cli/creds.json`.
 
 ```bash
 npm run login
@@ -47,7 +47,7 @@ Incoming messages are displayed in real time. Supported message types: text, voi
 
 ## Credentials file
 
-`~/.talk_cli/creds.json` stores:
+`~/.vxbot_cli/creds.json` stores:
 
 | Field     | Description                                                  |
 | --------- | ------------------------------------------------------------ |
@@ -61,7 +61,7 @@ Delete this file to force a fresh login.
 ## Project structure
 
 ```
-talk_cli/
+vxbot_cli/
 ├── src/
 │   ├── index.ts   — CLI entry point (login / chat commands)
 │   ├── api.ts     — HTTP wrappers for the ilink Bot API

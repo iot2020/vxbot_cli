@@ -1,5 +1,5 @@
 {
-  "name": "talk-cli",
+  "name": "vxbot_cli",
   "version": "1.0.0",
   "description": "Standalone WeChat ilink bot CLI — login, receive and send messages",
   "type": "module",

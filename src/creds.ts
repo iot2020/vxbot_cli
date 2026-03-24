@@ -1,6 +1,6 @@
 /**
- * Credential and sync-buf persistence for talk-cli.
- * Stored under ~/.talk_cli/
+ * Credential and sync-buf persistence for vxbot_cli.
+ * Stored under ~/.vxbot_cli/
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -14,7 +14,7 @@ export interface Creds {
 }
 
 function dir(): string {
-  return path.join(os.homedir(), ".talk_cli");
+  return path.join(os.homedir(), ".vxbot_cli");
 }
 
 function credsPath(): string {
